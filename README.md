@@ -18,3 +18,18 @@ How to Run:
 4. Turn on camera and start recognition
 
 Limitations: MediVoice is an experimental prototype. Gesture and facial expression recognition may be inaccurate and should not be treated as a clinical assessment or a substitute for direct patient communication. 
+
+
+Problem: People who are nonverbal or have speech impairments may experience difficulty communicating their needs. This can make expressing discomfort, requesting assistance, or communicating with caregiver more challenging. 
+
+Method: MediVoice uses MediaPipe computer vision to recognize supported hand gestures and facial expression cues through a camera. 
+
+Evaluation: MediVoice will be evaluated using gesture recognition accuracy and response time. 
+
+Who Benefits, and Who Could Be Harmed: 
+- MediVoice is designed to benefit nonverbal patients.
+- However, incorrect wrongful detection could lead to harm.
+
+What We Would Do With Another Month:
+- Expand the range of supported gestures
+- Improve reliability
