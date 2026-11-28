@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediVoice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h1>MediVoice</h1>
+  <p>See. Interpret. Communicate.</p>
+
+  <h2>Patient Communication</h2>
+
+  <video id="camera" autoplay playsinline muted></video>
+
+  <div>
+    <button id="start">Turn On Camera</button>
+    <button id="stop">Turn Off Camera</button>
+    <button id="recognition">Start Recognition</button>
+  </div>
+
+  <h3>Hand Gesture</h3>
+  <p id="handResult">Waiting...</p>
+
+  <h3>Facial Expression Cues</h3>
+  <p id="faceResult">Waiting...</p>
+
+  <h3>Communication Report</h3>
+  <p id="result">Waiting...</p>
+
+  <button id="speak">Read Aloud</button>
+
+  <p id="status">Camera is off.</p>
+
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>
