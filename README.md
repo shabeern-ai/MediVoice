@@ -17,6 +17,8 @@ How to Run:
 3. Allow camera access
 4. Turn on camera and start recognition
 
+OR: Visit this Link: https://codepen.io/editor/Shabeer-Noorzad/pen/01a22354-f01c-7913-b4dc-753e804f1c65. 
+
 Limitations: MediVoice is an experimental prototype. Gesture and facial expression recognition may be inaccurate and should not be treated as a clinical assessment or a substitute for direct patient communication. 
 
 
