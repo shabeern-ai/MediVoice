@@ -1,0 +1,71 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f6fb;
+  color: #18354d;
+  text-align: center;
+  margin: 0;
+  padding-bottom: 30px;
+}
+
+h1 {
+  background: #176b87;
+  color: white;
+  padding: 25px;
+  margin-top: 0;
+}
+
+h2 {
+  margin-top: 30px;
+}
+
+video {
+  width: 90%;
+  max-width: 500px;
+  background: lightgray;
+  border-radius: 12px;
+  display: block;
+  margin: 20px auto;
+}
+
+button {
+  background: #176b87;
+  color: white;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  margin: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #10536b;
+}
+
+h3 {
+  margin-top: 25px;
+  color: #176b87;
+}
+
+p {
+  line-height: 1.5;
+}
+
+#handResult,
+#faceResult,
+#result {
+  background: white;
+  padding: 14px;
+  margin: 10px auto;
+  width: 85%;
+  max-width: 500px;
+  border-radius: 8px;
+  min-height: 20px;
+}
+
+#status {
+  color: #176b87;
+  font-weight: bold;
+  margin-top: 20px;
+}
