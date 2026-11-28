@@ -33,3 +33,6 @@ Who Benefits, and Who Could Be Harmed:
 What We Would Do With Another Month:
 - Expand the range of supported gestures
 - Improve reliability
+
+
+AI use: Used AI Assistance to refine CSS.
